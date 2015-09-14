@@ -1,0 +1,3 @@
+1. Add new markdown file in `_posts` folder
+2. Name file `YYYY-MM-DD-title-of-blog.md` (ex. 2014-09-10-welcome-to-counterpac.md). Resulting URL of blog will be www.counterpac.org/YYYY/MM/DD/title-of-blog.html
+3. In markdown file, copy template from older blog files. The "summary" field is the copy that appears for each blog post on www.counterpac.org/blog. There's no character limit on the summary.
