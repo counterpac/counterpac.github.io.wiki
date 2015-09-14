@@ -1,5 +1,5 @@
 **Notes:** 
-- The timelines use a Javascript library called TimelineSetter from ProPublica. Full docs at http://propublica.github.io/timeline-setter/. I'd advise doing a quick review of the docs before installing.
+- The timelines use a Javascript library called TimelineSetter from ProPublica. Full docs at http://propublica.github.io/timeline-setter/. I'd recommend doing a quick review of the docs before installing.
 - When you run the tool, it looks for a CSV file to parse and outputs static assets, including an HTML file of the actual timeline, CSS and Javascript. The campaign pages on CounterPAC iframes the outputted HTML file.
 - The CSV file is created from a spreadsheet template (link below).
 - Install the library by running `gem install timeline_setter` in Terminal. The tool has only been tested on OSX, so it's advised not to use Windows computers to use the tool.
